@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#101827">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CIFAR-10 Gallery" android:textSize="28sp" android:textColor="#FFFFFF"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Official dataset examples · 32 × 32 RGB · Internet required" android:textColor="#CBD5E1" android:paddingBottom="12dp"/>
+<WebView android:id="@+id/cifar_image" android:layout_width="match_parent" android:layout_height="260dp"/>
+<TextView android:id="@+id/cifar_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="22sp" android:gravity="center"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<Button android:id="@+id/previous" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Previous"/>
+<Button android:id="@+id/next" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Next"/>
+</LinearLayout>
+<Button android:id="@+id/back" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Back to DigitVision"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Source: Krizhevsky, Nair and Hinton, CIFAR-10 dataset. Labels are supplied by the dataset, not predicted." android:textColor="#CBD5E1"/>
+</LinearLayout>

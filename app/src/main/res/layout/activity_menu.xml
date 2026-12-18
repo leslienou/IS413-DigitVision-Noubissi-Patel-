@@ -1,0 +1,60 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/bwbg">
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="DigitVision!"
+    android:textSize="36sp"
+    android:textStyle="bold"
+    android:shadowColor="#80000000"
+    android:shadowDx="2"
+    android:shadowDy="2"
+    android:shadowRadius="4"
+    android:textColor="#FFFFFF"/>
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Pick a Minigame! "
+    android:textColor="#545C61"
+    android:shadowColor="#80000000"
+    android:shadowDx="2"
+    android:shadowDy="2"
+    android:shadowRadius="4"
+    android:paddingBottom="24dp"/>
+
+    <Button
+        android:id="@+id/recognize"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#93C5FD"
+        android:text="Digit Recognition"
+        android:textColor="#FFFFFF" />
+
+    <Button
+    android:id="@+id/guess"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Guess the Code"
+    android:backgroundTint="#93C5FD"
+    android:textColor="#FFFFFF"/>
+<Button
+    android:id="@+id/draw"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Draw My Number"
+    android:backgroundTint="#93C5FD"
+    android:textColor="#FFFFFF"/>
+<Button
+    android:id="@+id/cifar_gallery"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="CIFAR-10 Gallery (Extra Credit)"
+    android:backgroundTint="#93C5FD"
+    android:textColor="#FFFFFF"/>
+</LinearLayout>

@@ -1,0 +1,118 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bwbg">
+
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#d1eefe">
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="DigitVision!"
+    android:textSize="30sp"
+    android:textColor="#FFFFFF"
+    android:shadowColor="#80000000"
+    android:shadowDx="2"
+    android:shadowDy="2"
+    android:shadowRadius="4"
+    android:textStyle="bold"/>
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/prompt"
+    android:text="Draw one centered digit from 0 to 9"
+    android:textSize="18sp"
+    android:textColor="#545C61"
+    android:paddingBottom="12dp"/>
+<RadioGroup
+    android:id="@+id/widths"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:checkedButton="@+id/medium">
+<RadioButton
+    android:id="@+id/thin"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Thin"
+    android:textColor="#FFFFFF"
+    android:shadowColor="#80000000"
+    android:shadowDx="2"
+    android:shadowDy="2"
+    android:shadowRadius="4"
+    android:buttonTint="#93C5FD"/>
+<RadioButton
+    android:id="@+id/medium"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Medium"
+    android:textColor="#FFFFFF"
+    android:shadowColor="#80000000"
+    android:shadowDx="2"
+    android:shadowDy="2"
+    android:shadowRadius="4"
+    android:buttonTint="#93C5FD"/>
+<RadioButton
+    android:id="@+id/thick"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Thick"
+    android:textColor="#FFFFFF"
+    android:shadowColor="#80000000"
+    android:shadowDx="2"
+    android:shadowDy="2"
+    android:shadowRadius="4"
+    android:buttonTint="#93C5FD"/>
+</RadioGroup><com.nex3z.fingerpaintview.FingerPaintView
+    android:id="@+id/paint"
+    android:layout_width="260dp"
+    android:layout_height="260dp"
+    android:background="#FFFFFF"
+       />
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+<Button
+    android:id="@+id/detect"
+    android:layout_width="0dp"
+    android:layout_weight="1"
+    android:layout_height="wrap_content"
+    android:text="Detect"
+    android:backgroundTint="#475569"
+    android:textColor="#FFFFFF"/>
+<Button
+    android:id="@+id/clear"
+    android:layout_width="0dp"
+    android:layout_weight="1"
+    android:layout_height="wrap_content"
+    android:text="Clear"
+    android:backgroundTint="#475569"
+    android:textColor="#FFFFFF"/>
+</LinearLayout>
+<TextView
+    android:id="@+id/result"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Prediction: —\nProbability: —\nTime: —"
+    android:textSize="18sp"
+    android:textColor="#FFFFFF"
+    android:background="#93C5FD"
+    android:padding="14dp"/>
+<Button
+    android:id="@+id/restart"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Restart Game"/>
+<Button
+    android:id="@+id/back"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Main Menu"/>
+</LinearLayout></ScrollView>
